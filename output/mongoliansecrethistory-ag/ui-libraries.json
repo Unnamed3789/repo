@@ -1,0 +1,31 @@
+{
+  "motion_level": 1,
+  "visual_direction": "parchment-nomad",
+  "core_libraries": ["framer-motion", "react-intersection-observer"],
+  "always_install": ["clsx", "tailwind-merge", "lucide-react", "date-fns", "react-hook-form", "zod", "zustand", "next-themes", "@radix-ui/react-slot"],
+  "dev_dependencies": ["@tailwindcss/typography", "tailwindcss-animate", "@next/bundle-analyzer"],
+  "shadcn_components": [],
+  "custom_components": [],
+  "animation_config": {
+    "scroll_behavior": "native",
+    "text_animation": "none",
+    "hover_interaction": "subtle-lift",
+    "page_transition": "fade",
+    "ambient_animation": "none",
+    "micro_interaction": "button-hover"
+  },
+  "motion_variants": ["fadeUp", "fadeIn", "fadeDown", "slideRight", "slideLeft", "scaleIn"],
+  "gsap_plugins": [],
+  "fonts": [
+    {
+      "family": "DM Sans",
+      "weights": ["300", "400", "500", "700"],
+      "subset": "latin"
+    },
+    {
+      "family": "Inter",
+      "weights": ["300", "400", "500", "700"],
+      "subset": "latin"
+    }
+  ]
+}

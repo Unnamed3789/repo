@@ -1,0 +1,29 @@
+{
+  "name": "mongoliansecrethistory",
+  "template_type": "tour",
+  "tone": "modern",
+  "language": "en",
+  "languages": ["en", "mn"],
+  "sections": ["about", "services", "blog", "pricing"],
+  "cms_sections": ["about", "contact", "blog", "faq"],
+  "allow_guest": false,
+  "branch_id": "",
+  "payment_ids": [],
+  "client_portal_id": "tMdQ0idsbefTCv_oT7WWC",
+  "erxes_endpoint": "https://projectone.next.erxes.io/gateway/graphql",
+  "erxes_app_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRQb3J0YWxJZCI6InRNZFEwaWRzYmVmVEN2X29UN1dXQyIsImlhdCI6MTc4MjU0MzE2OH0.korNPWufYRfUPhml0xXrQvMUYLub_45m1TY0V_VTsvw",
+  "erxes_cms_id": "6a3f786d363530fcb355f4fc",
+  "color_hint": null,
+  "extra_notes": "Use the ElevenLabs-inspired parchment design: warm paper surfaces (#fdfcfc canvas, #f5f3f1 cards), monochrome UI with black pill buttons and white outlined buttons, Waldenburg 300 weight for display headlines (substitute: DM Sans), Inter for all UI text. Color (#0447ff, #ff4704) used only in decorative gradient orbs, never as UI state. Border radius 9999px for all buttons, 20px for cards. 1200px max-width centered layout.",
+  "deploy_target": "vercel",
+  "ui_source": "website",
+  "ui_source_ref": "https://mongoliansecrethistory.mn/en",
+  "design_strategy": "beat-competitors",
+  "reference_url": "https://mongoliansecrethistory.mn/en",
+  "competitor_urls": [
+    "https://www.visitmongolia.com/",
+    "https://tourmongolia.com/",
+    "https://www.discovermongolia.mn/",
+    "https://www.viewmongolia.com/"
+  ]
+}

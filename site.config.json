@@ -1,0 +1,25 @@
+{
+  "name": "mongoliansecrethistory",
+  "template_type": "tour",
+  "tone": "modern",
+  "language": "en",
+  "languages": ["en", "mn"],
+  "sections": ["hero", "about", "services", "blog", "pricing"],
+  "ui_source": "words",
+  "ui_source_ref": "ElevenLabs-inspired parchment design with warm white canvas, monochrome UI, pill buttons, Waldenburg/DM Sans display fonts",
+  "design_strategy": "beat-competitors",
+  "reference_url": null,
+  "competitor_urls": [
+    "https://www.visitmongolia.com/",
+    "https://tourmongolia.com/",
+    "https://www.discovermongolia.mn/",
+    "https://www.viewmongolia.com/"
+  ],
+  "deploy_target": "vercel",
+  "color_hint": null,
+  "extra_notes": "ElevenLabs-inspired parchment design",
+  "client_portal_id": "tMdQ0idsbefTCv_oT7WWC",
+  "erxes_endpoint": "https://projectone.next.erxes.io/gateway/graphql",
+  "erxes_app_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjbGllbnRQb3J0YWxJZCI6InRNZFEwaWRzYmVmVEN2X29UN1dXQyIsImlhdCI6MTc4MjU0MzE2OH0.korNPWufYRfUPhml0xXrQvMUYLub_45m1TY0V_VTsvw",
+  "erxes_cms_id": ""
+}

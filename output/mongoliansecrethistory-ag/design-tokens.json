@@ -1,0 +1,41 @@
+{
+  "name": "Aurora Gradient",
+  "colors": {
+    "canvas": "#0d0d18",
+    "card": "rgba(255,255,255,0.03)",
+    "surface": "rgba(255,255,255,0.04)",
+    "accent": "#c084fc",
+    "accent-foreground": "#0d0d18",
+    "primary": "#f0e8ff",
+    "secondary": "#a0a0c0",
+    "muted": "#505070",
+    "border": "rgba(192,132,252,0.2)",
+    "accent-gold": "#c084fc"
+  },
+  "typography": {
+    "display": { "fontFamily": "Inter", "weight": "200" },
+    "heading": { "fontFamily": "Inter", "weight": "600" },
+    "body": { "fontFamily": "Inter", "weight": "400" },
+    "mono": { "fontFamily": "Inter", "weight": "500" }
+  },
+  "radius": {
+    "button": "22px",
+    "card": "16px",
+    "pill": "9999px",
+    "input": "12px"
+  },
+  "spacing": {
+    "page": "120px",
+    "section": "80px",
+    "element": "24px",
+    "gap": "16px"
+  },
+  "shadows": {
+    "card": "0 4px 20px rgba(0,0,0,0.3)",
+    "elevated": "0 8px 32px rgba(0,0,0,0.4)"
+  },
+  "motion": {
+    "duration": "300ms",
+    "easing": "ease-out"
+  }
+}

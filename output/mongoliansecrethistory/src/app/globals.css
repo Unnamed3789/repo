@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #fdfcfc;
+  --card: #f5f3f1;
+  --surface: #FBF8F2;
+  --color-primary: #000000;
+  --color-secondary: #777169;
+  --color-muted: #a59f97;
+  --color-border: #E5DFD4;
+  --border-ash: #e5e5e5;
+  --radius-card: 20px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 6px 24px rgba(0, 0, 0, 0.08);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --easing-default: cubic-bezier(0.4, 0, 0.2, 1);
+  --easing-decelerate: cubic-bezier(0, 0, 0.2, 1);
+  --easing-accelerate: cubic-bezier(0.4, 0, 1, 1);
+  --easing-emphasized: cubic-bezier(0.4, 0, 0, 1);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+  --color-border-ash: var(--border-ash);
+  --color-inverse: #F5F2E9;
+  --color-accent-violet: #0447ff;
+  --color-accent-orange: #ff4704;
+  --color-accent-primary: #7D6B3D;
+  --color-accent-gold: #B8860B;
+  --color-accent-light: #D4A843;
+  --color-hover-overlay: rgba(0, 0, 0, 0.04);
+  --color-active-overlay: rgba(0, 0, 0, 0.08);
+  --color-focus-ring: #000000;
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --radius-card: 20px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
+  --shadow-card-hover: 0 6px 24px rgba(0, 0, 0, 0.08);
+}
+
+body {
+  background-color: var(--canvas);
+  color: var(--color-primary);
+  font-family: var(--font-body), Inter, sans-serif;
+}
+
+.orb-violet {
+  background: radial-gradient(
+    120px circle at center,
+    rgba(4, 71, 255, 0.06),
+    transparent 70%
+  );
+}
+
+.orb-orange {
+  background: radial-gradient(
+    120px circle at center,
+    rgba(255, 71, 4, 0.06),
+    transparent 70%
+  );
+}

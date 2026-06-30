@@ -1,0 +1,413 @@
+import type { Tour } from "@/types/cms";
+
+const tours: Tour[] = [
+  {
+    _id: "tour-1",
+    name: "Classic Mongolia Express",
+    slug: "classic-mongolia-express",
+    duration: "7 days",
+    price: 1899,
+    currency: "USD",
+    description:
+      "The perfect introduction to Mongolia. Visit the capital Ulaanbaatar, explore Terelj National Park, stay in a traditional ger camp, and witness the spectacular Gobi Desert. This tour packs Mongolia's greatest hits into one unforgettable week.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival in Ulaanbaatar",
+        description: "Airport pickup, city tour including Gandan Monastery and Sukhbaatar Square.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Dinner"],
+      },
+      {
+        day: 2,
+        title: "Terelj National Park",
+        description: "Drive to Terelj National Park. Visit the iconic Turtle Rock and Aryabal Meditation Temple. Overnight in a traditional ger camp.",
+        overnight: "Ger Camp, Terelj",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 3,
+        title: "Genghis Khan Statue & Flight to Gobi",
+        description: "Visit the world's tallest equestrian statue, then fly to Dalanzadgad. Evening introduction to the Gobi Desert.",
+        overnight: "Ger Camp, Gobi",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 4,
+        title: "Flaming Cliffs & Khongor Sand Dunes",
+        description: "Explore Bayanzag (Flaming Cliffs) dinosaur fossil site. Drive to Khongoryn Els sand dunes for sunset camel riding.",
+        overnight: "Ger Camp, Gobi",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 5,
+        title: "Yol Valley & Return to UB",
+        description: "Hike through Yolyn Am (Vulture Valley), a stunning ice-filled gorge. Evening flight back to Ulaanbaatar.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 6,
+        title: "Cultural Immersion",
+        description: "Traditional Mongolian throat singing performance, cooking class to make buuz, and souvenir shopping at the Black Market.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 7,
+        title: "Departure",
+        description: "Transfer to airport for departure.",
+        overnight: "",
+        meals: ["Breakfast"],
+      },
+    ],
+    images: [
+      { _id: "img-t1-1", url: "/placeholder-tour-1.jpg", name: "Classic Mongolia" },
+    ],
+    maxGroupSize: 12,
+    difficulty: "Easy",
+    included: [
+      "All accommodation",
+      "All meals as indicated",
+      "Domestic flights",
+      "Professional English-speaking guide",
+      "All entrance fees",
+      "Airport transfers",
+    ],
+    excluded: [
+      "International flights",
+      "Travel insurance",
+      "Personal expenses",
+      "Tips",
+    ],
+  },
+  {
+    _id: "tour-2",
+    name: "Gobi Desert Adventure",
+    slug: "gobi-desert-adventure",
+    duration: "5 days",
+    price: 1499,
+    currency: "USD",
+    description:
+      "Deep dive into the Gobi Desert's most iconic landscapes. From dinosaur fossil sites to singing sand dunes, this tour is designed for nature lovers and adventure seekers who want to experience the raw beauty of southern Mongolia.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Ulaanbaatar to Gobi",
+        description: "Morning flight to Dalanzadgad. Drive to Khongoryn Els sand dunes.",
+        overnight: "Ger Camp near sand dunes",
+        meals: ["Lunch", "Dinner"],
+      },
+      {
+        day: 2,
+        title: "Khongoryn Els Sand Dunes",
+        description: "Full day exploring the singing sand dunes. Camel trekking and sandboarding.",
+        overnight: "Ger Camp near sand dunes",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 3,
+        title: "Flaming Cliffs",
+        description: "Visit Bayanzag for dinosaur fossil exploration. Photography at sunset.",
+        overnight: "Ger Camp, Bayanzag",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 4,
+        title: "Yolyn Am & Ongi Monastery",
+        description: "Hike Yolyn Am gorge. Visit the ruins of Ongi Monastery.",
+        overnight: "Ger Camp",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 5,
+        title: "Return to UB",
+        description: "Morning drive to Dalanzadgad, flight back to Ulaanbaatar.",
+        overnight: "",
+        meals: ["Breakfast", "Lunch"],
+      },
+    ],
+    images: [
+      { _id: "img-t2-1", url: "/placeholder-tour-2.jpg", name: "Gobi Adventure" },
+    ],
+    maxGroupSize: 10,
+    difficulty: "Moderate",
+    included: [
+      "Accommodation in ger camps",
+      "All meals",
+      "Domestic flights",
+      "English-speaking guide",
+      "Camel trekking",
+      "Park entrance fees",
+    ],
+    excluded: [
+      "International flights",
+      "Travel insurance",
+      "Alcoholic beverages",
+      "Tips",
+    ],
+  },
+  {
+    _id: "tour-3",
+    name: "Nomadic Life Experience",
+    slug: "nomadic-life-experience",
+    duration: "6 days",
+    price: 1299,
+    currency: "USD",
+    description:
+      "Live alongside nomadic herders in the Mongolian countryside. Learn to milk yaks, ride horses across the steppe, and experience the warmth of nomadic hospitality. This is Mongolia as few travelers ever see it.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival & Orientation",
+        description: "Arrive in Ulaanbaatar, meet your guide, and drive to the Khuvsgul region.",
+        overnight: "Ger Camp, Khuvsgul",
+        meals: ["Dinner"],
+      },
+      {
+        day: 2,
+        title: "Life with Herders",
+        description: "Join a nomadic family. Learn daily routines: herding sheep, milking cows, making dairy products.",
+        overnight: "Nomadic Ger",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 3,
+        title: "Horse Riding Expedition",
+        description: "Full-day horse trek through the Khuvsgul steppe with your nomadic hosts.",
+        overnight: "Nomadic Ger",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 4,
+        title: "Lake Khuvsgul Exploration",
+        description: "Visit the pristine Lake Khuvsgul, Mongolia's deepest lake. Kayaking and hiking.",
+        overnight: "Ger Camp, Lakeside",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 5,
+        title: "Cultural Exchange",
+        description: "Learn traditional crafts, throat singing, and archery from local experts. Evening bonfire with storytelling.",
+        overnight: "Ger Camp, Khuvsgul",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 6,
+        title: "Return to UB",
+        description: "Drive back to Ulaanbaatar. Farewell dinner in the city.",
+        overnight: "",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+    ],
+    images: [
+      { _id: "img-t3-1", url: "/placeholder-tour-3.jpg", name: "Nomadic Life" },
+    ],
+    maxGroupSize: 8,
+    difficulty: "Moderate",
+    included: [
+      "All accommodation",
+      "All meals",
+      "Horse riding equipment",
+      "Professional guide",
+      "Contribution to nomadic family",
+    ],
+    excluded: [
+      "International flights",
+      "Travel insurance",
+      "Personal gear",
+    ],
+  },
+  {
+    _id: "tour-4",
+    name: "Mongolia Grand Circuit",
+    slug: "mongolia-grand-circuit",
+    duration: "14 days",
+    price: 3499,
+    currency: "USD",
+    description:
+      "The ultimate Mongolia expedition covering the entire country. From the Altai Mountains in the west to the Gobi Desert in the south, from Khuvsgul Lake in the north to the eastern steppes — this is the complete Mongolian experience.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival in Ulaanbaatar",
+        description: "Arrival and city orientation.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Dinner"],
+      },
+      {
+        day: 2,
+        title: "Terelj & Genghis Khan",
+        description: "Terelj National Park and Genghis Khan Statue Complex.",
+        overnight: "Ger Camp, Terelj",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 3,
+        title: "Flight to Gobi",
+        description: "Fly to Gobi. Explore Bayanzag and the surrounding desert.",
+        overnight: "Ger Camp, Gobi",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 4,
+        title: "Gobi Exploration",
+        description: "Khongoryn Els sand dunes and Yolyn Am gorge.",
+        overnight: "Ger Camp, Gobi",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 5,
+        title: "Orkhon Valley",
+        description: "Drive to the Orkhon Valley UNESCO site. Visit Tuvkhun Monastery and Ulaan Tsutgalan waterfall.",
+        overnight: "Ger Camp, Orkhon",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 6,
+        title: "Karakorum",
+        description: "Explore the ancient Mongol capital Karakorum and Erdene Zuu Monastery.",
+        overnight: "Guesthouse, Karakorum",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 7,
+        title: "Khuvsgul Lake",
+        description: "Drive to Khuvsgul Lake. Evening by the lake.",
+        overnight: "Ger Camp, Khuvsgul",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 8,
+        title: "Khuvsgul Exploration",
+        description: "Full day at Khuvsgul: hiking, kayaking, visiting reindeer herders.",
+        overnight: "Ger Camp, Khuvsgul",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 9,
+        title: "Altai Mountains",
+        description: "Fly to western Mongolia. Explore the Altai Tavan Bogd region.",
+        overnight: "Ger Camp, Altai",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 10,
+        title: "Eagle Hunters",
+        description: "Visit Kazakh eagle hunter families. Witness the ancient tradition of golden eagle hunting.",
+        overnight: "Ger Camp, Altai",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 11,
+        title: "Eastern Steppe",
+        description: "Fly east. Explore the vast eastern steppe and visit the birthplace of Genghis Khan.",
+        overnight: "Ger Camp, East",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 12,
+        title: "Eastern Exploration",
+        description: "Drive through the Dornod Steppe, spot wildlife including gazelles and eagles.",
+        overnight: "Ger Camp, East",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 13,
+        title: "Return to UB",
+        description: "Fly back to Ulaanbaatar. Farewell dinner with cultural performance.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 14,
+        title: "Departure",
+        description: "Airport transfer.",
+        overnight: "",
+        meals: ["Breakfast"],
+      },
+    ],
+    images: [
+      { _id: "img-t4-1", url: "/placeholder-tour-4.jpg", name: "Grand Circuit" },
+    ],
+    maxGroupSize: 10,
+    difficulty: "Challenging",
+    included: [
+      "All accommodation",
+      "All meals",
+      "All domestic flights",
+      "Expert guide throughout",
+      "Kazakh eagle hunter visit",
+      "All entrance and permit fees",
+    ],
+    excluded: [
+      "International flights",
+      "Travel insurance",
+      "Personal expenses",
+      "Tips",
+    ],
+  },
+  {
+    _id: "tour-5",
+    name: "Ulaanbaatar City Break",
+    slug: "ulaanbaatar-city-break",
+    duration: "3 days",
+    price: 699,
+    currency: "USD",
+    description:
+      "Explore Mongolia's vibrant capital city. Museum tours, cultural performances, and culinary experiences in and around Ulaanbaatar. Perfect for business travelers or those with limited time.",
+    itinerary: [
+      {
+        day: 1,
+        title: "Arrival & City Tour",
+        description: "Airport pickup. Visit Sukhbaatar Square, National Museum, and Gandan Monastery.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Lunch", "Dinner"],
+      },
+      {
+        day: 2,
+        title: "Culture & Cuisine",
+        description: "Morning at the Bogd Khan Winter Palace. Cooking class. Evening traditional concert.",
+        overnight: "Hotel in Ulaanbaatar",
+        meals: ["Breakfast", "Lunch", "Dinner"],
+      },
+      {
+        day: 3,
+        title: "Departure",
+        description: "Morning shopping at the Black Market. Transfer to airport.",
+        overnight: "",
+        meals: ["Breakfast"],
+      },
+    ],
+    images: [
+      { _id: "img-t5-1", url: "/placeholder-tour-5.jpg", name: "Ulaanbaatar City" },
+    ],
+    maxGroupSize: 15,
+    difficulty: "Easy",
+    included: [
+      "Hotel accommodation",
+      "Meals as indicated",
+      "Professional guide",
+      "Museum entrance fees",
+      "Airport transfers",
+    ],
+    excluded: [
+      "International flights",
+      "Travel insurance",
+      "Personal expenses",
+    ],
+  },
+];
+
+const tourMap = new Map(tours.map((t) => [t.slug, t]));
+
+export function getTours(_locale?: string): Tour[] {
+  return tours;
+}
+
+export function getTourBySlug(
+  slug: string,
+  _locale?: string
+): Tour | null {
+  return tourMap.get(slug) ?? null;
+}

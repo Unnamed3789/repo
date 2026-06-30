@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --canvas: #0d0d18;
+  --card: rgba(255,255,255,0.03);
+  --surface: rgba(255,255,255,0.04);
+  --color-primary: #f0e8ff;
+  --color-secondary: #a0a0c0;
+  --color-muted: #505070;
+  --color-border: rgba(192,132,252,0.2);
+  --border-ash: rgba(192,132,252,0.15);
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.3);
+  --shadow-card-hover: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --duration-fast: 200ms;
+  --duration-normal: 300ms;
+  --duration-slow: 500ms;
+  --easing-default: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-card: var(--card);
+  --color-surface: var(--surface);
+  --color-primary: var(--color-primary);
+  --color-secondary: var(--color-secondary);
+  --color-muted: var(--color-muted);
+  --color-border: var(--color-border);
+  --color-border-ash: var(--border-ash);
+  --color-inverse: #0d0d18;
+  --color-accent-gold: #c084fc;
+  --color-accent-light: #d8b4fe;
+  --color-focus-ring: #c084fc;
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+  --radius-card: 16px;
+  --radius-pill: 9999px;
+}
+
+button, [role="button"] { cursor: pointer; }
+
+body {
+  background-color: var(--canvas);
+  color: var(--color-primary);
+  font-family: var(--font-body), Inter, sans-serif;
+}
+

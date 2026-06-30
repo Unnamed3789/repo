@@ -1,0 +1,142 @@
+{
+  "nav": {
+    "home": "Home",
+    "tours": "Tours",
+    "about": "About",
+    "blog": "Blog",
+    "accommodation": "Accommodation",
+    "planTrip": "Plan a Trip",
+    "login": "Log In",
+    "bookNow": "Book Now"
+  },
+  "hero": {
+    "superhead": "Mongolian Secret History",
+    "headline": "Discover the Land of the Eternal Blue Sky",
+    "subheadline": "Unforgettable journeys through Mongolia's vast steppes, ancient traditions, and nomadic hospitality.",
+    "ctaTours": "Explore Tours",
+    "ctaPlan": "Plan Your Trip"
+  },
+  "steps": {
+    "sectionLabel": "How It Works",
+    "sectionTitle": "Your Journey Starts Here",
+    "steps": [
+      { "icon": "userPlus", "title": "Sign Up", "description": "Create your account in seconds and start exploring." },
+      { "icon": "calendar", "title": "Schedule", "description": "Pick your dates and we'll handle the rest." },
+      { "icon": "compass", "title": "Discover", "description": "Browse our curated tours and experiences." },
+      { "icon": "map", "title": "Plan Route", "description": "Customize your itinerary with local experts." },
+      { "icon": "smile", "title": "Enjoy", "description": "Travel with confidence — we've got you covered." }
+    ]
+  },
+  "tours": {
+    "sectionLabel": "Our Tours",
+    "sectionTitle": "Curated Adventures Across Mongolia"
+  },
+  "blog": {
+    "sectionLabel": "Blog",
+    "sectionTitle": "Stories from the Steppe",
+    "readMore": "Read More"
+  },
+  "footer": {
+    "rights": "© 2026 Mongolian Secret History. All rights reserved.",
+    "tagline": "Discover the heart of nomadic Mongolia with premium cultural tours."
+  },
+  "about": {
+    "title": "About Us",
+    "missionTitle": "Our Mission",
+    "valuesTitle": "Our Values",
+    "missionText": "We connect travelers with Mongolia's authentic nomadic culture, breathtaking landscapes, and centuries-old traditions through thoughtfully curated experiences.",
+    "valuesText": "Sustainability, cultural respect, and genuine hospitality guide every journey we create."
+  },
+  "contact": {
+    "title": "Contact Us",
+    "address": "Ulaanbaatar, Mongolia",
+    "phone": "+976 7000 1234",
+    "email": "hello@mongoliansecrethistory.com",
+    "submit": "Send Message",
+    "namePlaceholder": "Your Name",
+    "emailPlaceholder": "Your Email",
+    "messagePlaceholder": "Your Message"
+  },
+  "login": {
+    "title": "Welcome Back",
+    "subtitle": "Sign in to manage your bookings and account.",
+    "emailPlaceholder": "Email",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign In",
+    "oauthLabel": "Or continue with",
+    "registerLink": "Don't have an account? Register"
+  },
+  "register": {
+    "title": "Create Account",
+    "subtitle": "Join us and start planning your Mongolian adventure.",
+    "namePlaceholder": "Full Name",
+    "emailPlaceholder": "Email",
+    "phonePlaceholder": "Phone",
+    "passwordPlaceholder": "Password",
+    "confirmPasswordPlaceholder": "Confirm Password",
+    "createAccount": "Create Account",
+    "oauthLabel": "Or sign up with",
+    "loginLink": "Already have an account? Sign In"
+  },
+  "booking": {
+    "title": "Book Your Tour",
+    "subtitle": "Fill in the details and we'll confirm your reservation.",
+    "submit": "Confirm Booking",
+    "namePlaceholder": "Full Name",
+    "emailPlaceholder": "Email",
+    "phonePlaceholder": "Phone",
+    "datesPlaceholder": "Preferred Dates",
+    "travelersPlaceholder": "Number of Travelers",
+    "requestsPlaceholder": "Special Requests"
+  },
+  "pricing": {
+    "title": "Pricing",
+    "subtitle": "Choose the experience that suits you best.",
+    "essential": "Essential",
+    "premium": "Premium",
+    "luxury": "Luxury",
+    "getStarted": "Get Started",
+    "perPerson": "per person"
+  },
+  "testimonials": {
+    "title": "What Travelers Say",
+    "subtitle": "Hear from those who have traveled with us."
+  },
+  "toursPage": {
+    "title": "Our Tours",
+    "subtitle": "Discover the best of Mongolia with our handpicked tours.",
+    "fromPrice": "From",
+    "days": "days",
+    "bookNow": "Book Now"
+  },
+  "blogPage": {
+    "title": "Blog",
+    "subtitle": "Stories, guides, and insights from the heart of Mongolia."
+  },
+  "accommodation": {
+    "title": "Accommodation",
+    "subtitle": "Stay in comfort — from luxury camps to traditional ger stays."
+  },
+  "planTrip": {
+    "title": "Plan Your Trip",
+    "subtitle": "Build your dream Mongolia itinerary with our local experts.",
+    "buildTour": "Build Your Tour"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "lastUpdated": "Last updated: June 2026"
+  },
+  "account": {
+    "title": "My Account",
+    "logout": "Log Out"
+  },
+  "tourDetail": {
+    "backToTours": "Back to Tours",
+    "itinerary": "Itinerary",
+    "overnight": "Overnight",
+    "meals": "Meals",
+    "readyLabel": "Ready to Go?",
+    "readyTitle": "Book Your Adventure Today",
+    "bookNow": "Book Now"
+  }
+}
